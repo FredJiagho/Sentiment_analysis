@@ -22,14 +22,23 @@ Models are trained on product review datasets and evaluated on validation and te
 Sentiment_analysis/
 
 ├── main.py                 # Main entry point - data loading and processing
+
 ├── project1.py            # Algorithm implementations (Perceptron, Hinge Loss, BoW)
+
 ├── utils.py               # Utilities for data loading and visualization
+
 ├── test.py                # Test suite to validate implementations
+
 ├── stopwords.txt          # List of stopwords to ignore
+
 ├── toy_data.tsv           # Small dataset for testing
+
 ├── reviews_train.tsv      # Training data
+
 ├── reviews_val.tsv        # Validation data
+
 ├── reviews_test.tsv       # Test data
+
 └── reviews_submit.tsv     # Submission data
 
 
