@@ -20,6 +20,7 @@ Models are trained on product review datasets and evaluated on validation and te
 ## 📁 Project Structure
 
 Sentiment_analysis/
+
 ├── main.py                 # Main entry point - data loading and processing
 ├── project1.py            # Algorithm implementations (Perceptron, Hinge Loss, BoW)
 ├── utils.py               # Utilities for data loading and visualization
