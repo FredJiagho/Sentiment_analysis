@@ -27,8 +27,6 @@ Sentiment_analysis/
 
 ├── utils.py               # Utilities for data loading and visualization
 
-├── test.py                # Test suite to validate implementations
-
 ├── stopwords.txt          # List of stopwords to ignore
 
 ├── toy_data.tsv           # Small dataset for testing
@@ -126,15 +124,6 @@ The project should produce:
 - Result visualizations (if matplotlib is used)
 - Comparative evaluation of different algorithms
 
-## 🐛 Testing
-
-The test suite validates implementations by checking:
-- Loss calculations
-- Perceptron updates
-- Correct feature extraction
-- Result consistency
-
-Run tests regularly to ensure the code works correctly.
 
 ## 📖 Key Concepts
 
